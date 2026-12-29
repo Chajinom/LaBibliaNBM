@@ -1,6 +1,12 @@
 # Project history / Historia del proyecto
 
-[English](#english) | [Español](#español)
+<p align="center">
+  <a href="#espanol"><strong>Español</strong></a>
+  |
+  <a href="#english"><strong>English</strong></a>
+</p>
+
+<a id="english"></a>
 
 ## English
 
@@ -80,6 +86,8 @@ The next steps depend in part on the community:
 The hope is simple: that the Bible may be read, shared and translated more freely.
 
 ---
+
+<a id="espanol"></a>
 
 ## Español
 

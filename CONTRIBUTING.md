@@ -1,6 +1,12 @@
 # Contributing / Cómo contribuir
 
-[English](#english) | [Español](#español)
+<p align="center">
+  <a href="#espanol"><strong>Español</strong></a>
+  |
+  <a href="#english"><strong>English</strong></a>
+</p>
+
+<a id="english"></a>
 
 ## English
 
@@ -43,6 +49,8 @@ By submitting a contribution, you confirm that you have the right to contribute 
 Do not copy text from copyrighted Bible translations or protected editorial material. Comparative references may be mentioned in discussion, but they must not be incorporated literally into the text.
 
 ---
+
+<a id="espanol"></a>
 
 ## Español
 

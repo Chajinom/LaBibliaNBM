@@ -1,6 +1,10 @@
 # LaBibliaNBM
 
-[English](#english) | [Español](#español)
+<p align="center">
+  <a href="#espanol"><strong>Español</strong></a>
+  |
+  <a href="#english"><strong>English</strong></a>
+</p>
 
 > Then God said to him: “Look, I am making a covenant. Before all your people I will do wonders that have never been seen in any nation on earth. All the people among whom you live will see the work of the Lord, because what I will do through you will be awe-inspiring.”<br>
 > — Exodus 34:10, English rendering of LaBibliaNBM
@@ -9,6 +13,8 @@
 > — Éxodo 34:10, LaBibliaNBM
 
 ---
+
+<a id="english"></a>
 
 ## English
 
@@ -106,6 +112,8 @@ LaBibliaNBM is a **paraphrase**, not a literal translation or an academic editio
 Corrections, observations and proposals are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
+
+<a id="espanol"></a>
 
 ## Español
 

@@ -80,7 +80,7 @@ The next steps depend in part on the community:
 - improving clarity and readability;
 - testing the text in real applications;
 - creating audio, print and digital editions;
-- translating the text into other languages;
+- translating the text into other languages — a first English pericope draft has already begun;
 - building tools that make the Bible more accessible.
 
 The hope is simple: that the Bible may be read, shared and translated more freely.
@@ -161,7 +161,7 @@ Los próximos pasos dependen en parte de la comunidad:
 - mejorar claridad y legibilidad;
 - probar el texto en aplicaciones reales;
 - crear ediciones de audio, impresión y formatos digitales;
-- traducir el texto a otros idiomas;
+- traducir el texto a otros idiomas — ya comenzó un primer borrador inglés de las perícopas;
 - construir herramientas que hagan la Biblia más accesible.
 
 La esperanza es sencilla: que la Biblia pueda leerse, compartirse y traducirse con mayor libertad.

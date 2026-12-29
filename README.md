@@ -103,6 +103,10 @@ If you start a translation and want others to find it, open an issue with:
 - the status of the translation;
 - whether you are looking for collaborators.
 
+### Current translation preview
+
+An English pericope translation is already underway at [`translations/en/pericopas/`](translations/en/pericopas/). It currently includes twelve complete books: Ruth plus the New Testament books from Matthew through Philippians. It is a draft preview, not a finished English edition. See [`translations/en/README.md`](translations/en/README.md).
+
 ### Editorial caution
 
 LaBibliaNBM is a **paraphrase**, not a literal translation or an academic edition of the original languages. For exegesis, academic work or precision doctrinal decisions, compare it with formal translations and with the Hebrew, Aramaic and Greek text.
@@ -208,6 +212,10 @@ Si empiezas una traducción y quieres que otras personas la encuentren, abre un 
 - el enlace al repositorio o proyecto;
 - el estado de la traducción;
 - si estás buscando colaboradores.
+
+### Avance de traducción actual
+
+Ya está en marcha una traducción inglesa de las perícopas en [`translations/en/pericopas/`](translations/en/pericopas/). Por ahora incluye doce libros completos: Rut más los libros del Nuevo Testamento desde Mateo hasta Filipenses. Es un borrador de avance, no una edición inglesa terminada. Consulta [`translations/en/README.md`](translations/en/README.md).
 
 ### Advertencia editorial
 

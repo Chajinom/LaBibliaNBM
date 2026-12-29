@@ -6,7 +6,7 @@ The English text is being produced from the Spanish pericope edition **v31**. It
 
 ## Currently included
 
-Twelve complete biblical books are included so far.
+Twenty-eight complete biblical books are included so far.
 
 ### Old Testament / `OT`
 
@@ -14,19 +14,9 @@ Twelve complete biblical books are included so far.
 
 ### New Testament / `NT`
 
-- Matthew — complete book
-- Mark — complete book
-- Luke — complete book
-- John — complete book
-- Acts — complete book
-- Romans — complete book
-- 1 Corinthians — complete book
-- 2 Corinthians — complete book
-- Galatians — complete book
-- Ephesians — complete book
-- Philippians — complete book
+The complete New Testament is included: all 27 books from Matthew through Revelation.
 
-The rest of the Bible is not included yet.
+The rest of the Old Testament is not included yet.
 
 ## Why publish an incomplete preview?
 

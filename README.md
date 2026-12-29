@@ -105,7 +105,7 @@ If you start a translation and want others to find it, open an issue with:
 
 ### Current translation preview
 
-An English pericope translation is already underway at [`translations/en/pericopas/`](translations/en/pericopas/). It currently includes twelve complete books: Ruth plus the New Testament books from Matthew through Philippians. It is a draft preview, not a finished English edition. See [`translations/en/README.md`](translations/en/README.md).
+An English pericope translation is already underway at [`translations/en/pericopas/`](translations/en/pericopas/). It currently includes the complete New Testament — all 27 books — plus Ruth. It is a draft preview, not a finished English edition. See [`translations/en/README.md`](translations/en/README.md).
 
 ### Editorial caution
 
@@ -215,7 +215,7 @@ Si empiezas una traducción y quieres que otras personas la encuentren, abre un 
 
 ### Avance de traducción actual
 
-Ya está en marcha una traducción inglesa de las perícopas en [`translations/en/pericopas/`](translations/en/pericopas/). Por ahora incluye doce libros completos: Rut más los libros del Nuevo Testamento desde Mateo hasta Filipenses. Es un borrador de avance, no una edición inglesa terminada. Consulta [`translations/en/README.md`](translations/en/README.md).
+Ya está en marcha una traducción inglesa de las perícopas en [`translations/en/pericopas/`](translations/en/pericopas/). Por ahora incluye el Nuevo Testamento completo —los 27 libros— más Rut. Es un borrador de avance, no una edición inglesa terminada. Consulta [`translations/en/README.md`](translations/en/README.md).
 
 ### Advertencia editorial
 
